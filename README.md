@@ -22,7 +22,6 @@ For each spider, activity counts were logged alongside a `lights` on/off indicat
 | `Raster Plots/` | Output figures — raster plots and average subjective activity graphs (LD/DD) — per spider. |
 | `Toporikova-SFN Poster.pdf` | Conference poster summarizing the project. |
 | `Modeling Spider Circadian Rhythms through Gene Expression*.pptx` | Related presentation slides. |
-| `.Rhistory` | Leftover R console history (not part of the analysis pipeline). |
 
 ## Methods
 
