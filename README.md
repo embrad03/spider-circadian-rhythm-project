@@ -1,5 +1,3 @@
-# spider-circadian-rhythm-project
-
 # Spider Circadian Rhythm Project
 
 Analysis of locomotor activity data from *Metazygia* spiders to characterize their circadian (free-running) rhythms under different lighting conditions. This work supported the poster "Modeling Spider Circadian Rhythms through Gene Expression," presented at the Society for Neuroscience (SFN).
