@@ -15,9 +15,10 @@ For each spider, activity counts were logged alongside a `lights` on/off indicat
 
 | File | Purpose |
 | --- | --- |
-| `Functions.ipynb` | Core helper functions: trimming data to whole days, building a `Date_Time` index, and `spiderraster()`, which plots a per-day raster (actogram) of one spider's activity with shaded dark periods. |
-| `Raster Test (1).ipynb`, `Other Spider Rasters.ipynb`, `Untitled6.ipynb`, `Untitled6 (1).ipynb` | Notebooks applying the raster-plotting and analysis functions to individual spiders' data. |
-| `Different Subjective Days Barplot.ipynb` | Estimates each spider's free-running period under LD and DD using a Lomb-Scargle periodogram (`gatspy`), searching for the best-fit period between 18–36 hours; also compares activity across subjective days. |
+| `raster_and_helper_functions.ipynb` | Core helper functions: trimming data to whole days, building a `Date_Time` index, and `spiderraster()`, which plots a per-day raster (actogram) of one spider's activity with shaded dark periods. |
+| `raster_plots_v1.ipynb`, `Other Spider Rasters.ipynb` | Notebooks applying the raster-plotting functions to individual spiders' data. |
+| `period_estimation_astropy_scratch.ipynb`, `period_estimation_astropy_scratch_v2.ipynb` | Exploratory notebooks estimating free-running period using `astropy`'s Lomb-Scargle implementation and `scipy.signal.argrelextrema`. |
+| `free_running_period_and_subjective_day_barplots.ipynb` | Estimates each spider's free-running period under LD and DD using a Lomb-Scargle periodogram (`gatspy`), searching for the best-fit period between 18–36 hours; also compares activity across subjective days. |
 | `Raster Plots/` | Output figures — raster plots and average subjective activity graphs (LD/DD) — per spider. |
 | `Toporikova-SFN Poster.pdf` | Conference poster summarizing the project. |
 | `Modeling Spider Circadian Rhythms through Gene Expression*.pptx` | Related presentation slides. |
@@ -51,7 +52,7 @@ pip install pandas numpy matplotlib Pillow gatspy statsmodels
 ## Usage
 
 1. Place the monitor CSV export(s) (e.g. `Metazygia monitor 1.csv`, `Metazygia monitor 1_DD.csv`) in the repo root.
-2. Run `Functions.ipynb` first to load the helper functions.
+2. Run `raster_and_helper_functions.ipynb` first to load the helper functions.
 3. Run the notebook corresponding to the analysis you want (raster plots, period estimation, subjective-day comparisons). Output figures are saved as `.jpg`/`.png` files (see `Raster Plots/` for examples).
 
 ## Notes
